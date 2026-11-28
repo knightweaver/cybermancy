@@ -6,6 +6,7 @@ Recorded October 6, 2026. This page preserves the GM's candidate list and its ap
 
 - Stella Brownlock, Xibo, Selka Rivineuve, and Plexitron (Plex) remain active PCs. Prior adventure transcripts and retellings may inform future tie-ins.
 - O2, **The Definitive Record**, is located in **Bombshell**.
+- The Shelter and Alder House are separate Old City institutions. The Shelter occupies a deteriorating stone church; Alice, Bob, and Xibo are its only permanent residents, while others use it for temporary refuge. Alder House occupies a converted hotel and is run by Margaret “Mags” Okafor.
 - VB2, **Green Recovery**, moves to **Old City**. Clearance or redevelopment could threaten Xibo's Shelter; destruction is a possible outcome, not an established event.
 - **Dr. Elias Voss** is Selka's researcher contact and the same NPC involved in Adventure 3. **Elian Voss** in the older character notes is a superseded name, not a second person. Existing repository adventure records already use Elias.
 - Little is established about Peggy's current whereabouts. Preserve that uncertainty.
@@ -20,9 +21,9 @@ The list retains the GM's order rather than assigning a numerical ranking. The f
 | D2 — License to Make | Stella; Eriador, independent fabrication, coworkers, and Peony | Highest-confidence personal tie-in |
 | O2 — The Definitive Record | Plex; preservation and maintenance of truth | Strong candidate; located in Bombshell |
 | AV2 — The Talent Window | Possible Plex tie; University involvement may interest the professors at the table | Tentative; establish a personal connection without exposing the Adyton or assuming Astraea participates |
-| O1 — The Verified Citizen | Xibo; another Shelter resident is the catalyst | Candidate; the resident's identity and problem remain to be developed |
-| HB1 — The Perfect Neighborhood | Xibo; another Shelter resident is the catalyst | Candidate; connect the resident to Helios Corridor acquisitions or dependencies without relocating the scheme to Old City |
-| VB2 — Green Recovery | Xibo; Old City clearance or redevelopment could destroy the Shelter | Confirmed relocation; specific threat and outcome remain open |
+| O1 — The Verified Citizen | Xibo; someone who regularly uses The Shelter is the catalyst | Candidate; the visitor's identity and problem remain to be developed |
+| HB1 — The Perfect Neighborhood | Xibo; a Shelter visitor with connections to Helios Corridor is the catalyst | Candidate; connect the visitor to Helios Corridor acquisitions or dependencies without relocating the scheme to Old City |
+| VB2 — Green Recovery | Xibo; potential Old City clearance or redevelopment threatens his home and the community served by The Shelter | Confirmed relocation; specific threat and outcome remain open |
 | VS1 / O3 / CVAI2 | Introduce West Seattle through freedom of information and competing control of networks | Candidate cluster; retain distinct Vesper, OmniTrine, and VAI motives |
 | CG2 — Patent the Impossible | Follow-on to Adventure 3; ChimeraGene wants to study altered creatures and may indirectly back Elias Voss | Proposed extension; backing is not confirmed |
 | VB3 — The Living Firewall | Potential post-Adventure 3 development | Candidate; do not assign the cause of Adventure 3's abnormal wildlife to Verdant |
