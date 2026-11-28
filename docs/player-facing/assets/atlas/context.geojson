@@ -1274,7 +1274,8 @@
         "known_for": "A crumbling church, temporary refuge, and caretakers Alice and Bob",
         "access": "Public shelter areas; private areas are closed to visitors",
         "description": "The Shelter occupies a huge, crumbling stone church surrounded by skyscrapers near the northern edge of Old City. Known locally simply as the Shelter, it is run by Alice and Bob, who speak with Russian accents. People without housing use the shelter, but its users do not generally live there permanently.",
-        "connections": "Old City residents and people seeking temporary shelter"
+        "connections": "Old City residents and people seeking temporary shelter",
+        "image_asset": "images/locations/poi-the-shelter.webp"
       },
       "geometry": {
         "type": "Point",

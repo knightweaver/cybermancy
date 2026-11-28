@@ -1337,8 +1337,9 @@
         "access": "Public shelter areas; private areas are closed to visitors",
         "description": "The Shelter occupies a huge, crumbling stone church surrounded by skyscrapers near the northern edge of Old City. Known locally simply as the Shelter, it is run by Alice and Bob, who speak with Russian accents. People without housing use the shelter, but its users do not generally live there permanently.",
         "connections": "Old City residents and people seeking temporary shelter",
-        "gm_notes": "Alice and Bob are Firbolgs according to the character notes; Xibo suspects this, and both wear hats that conceal their ears. They and Xibo are the only permanent residents. Alice gave Xibo an antique netrunner deck and permission to stay. A locked door bears a bull symbol and the scratched inscription 'Battle Cathedral of the Church of Bovinity Unchained'. This suggests a possible association, not a confirmed identity, affiliation, or explanation. Despite the valuable location, the property has avoided corporate acquisition. Local gang protection collectors visit, but Xibo suspects Alice and Bob pay nothing; whether this is an arrangement or a performance remains unresolved. Preserve the uncertainty around Peggy and Xibo's history. The earlier character notes differ on whether Alice gave Xibo the deck or he found it; do not resolve this discrepancy here. VB2 (Green Recovery) may threaten the Shelter through clearance or redevelopment; destruction is a possible outcome, not an established event. O1 (The Verified Citizen) and HB1 (The Perfect Neighborhood) may involve another Shelter user as a catalyst, not necessarily a permanent resident.",
-        "audience": "player"
+        "gm_notes": "Alice and Bob and Xibo are the only permanent residents. A locked door bears a bull symbol and the scratched inscription 'Battle Cathedral of the Church of Bovinity Unchained'. ",
+        "audience": "player",
+        "image_asset": "images/locations/poi-the-shelter.webp"
       },
       "geometry": {
         "type": "Point",
