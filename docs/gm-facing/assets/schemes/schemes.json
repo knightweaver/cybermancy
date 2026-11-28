@@ -522,7 +522,7 @@
           "id": "O1-H1",
           "title": "Mission-entry hook",
           "status": "draft-hook",
-          "description": "Mags Okafor needs an original records archive recovered before Alder House residents lose access to services.",
+          "description": "Alice and Bob need an original records archive recovered before several people who rely on The Shelter lose access to essential services.",
           "revealed": false,
           "url": ""
         }
@@ -531,7 +531,7 @@
         {
           "id": "O1-R1",
           "title": "A person who will not reconcile",
-          "description": "Rumor: “Someone at the Shelter tried consolidating their records. Now the identity service says their tenancy and benefits belong to different people.”\n\nSuggested delivery: A Shelter resident speaking to Xibo.\n\nGM context: New proposed resident-level manifestation of O1. This does not diagnose Xibo, identify Peggy, or require him to disclose his past.",
+          "description": "Rumor: “Someone at the Shelter tried consolidating their records. Now the identity service says their tenancy and benefits belong to different people.”\n\nSuggested delivery: A regular Shelter visitor speaking to Xibo.\n\nGM context: New proposed visitor-level manifestation of O1. This does not diagnose Xibo, identify Peggy, or require him to disclose his past.",
           "status": "available",
           "revealed": false,
           "url": ""
@@ -539,14 +539,15 @@
         {
           "id": "O1-R2",
           "title": "Help with one condition",
-          "description": "Rumor: “OmniTrine says it can fix a Shelter resident’s missing credentials for free—if every clinic, landlord, and employer uses its account afterward.”\n\nSuggested delivery: Resident comparing an assistance offer with Alice or Bob.\n\nGM context: Accurate account-consolidation pressure. The resident’s history and decision remain open; help need not require PC backstory disclosure.",
+          "description": "Rumor: “OmniTrine says it can fix a Shelter visitor’s missing credentials for free—if every clinic, landlord, and employer uses its account afterward.”\n\nSuggested delivery: Shelter visitor comparing an assistance offer with Alice or Bob.\n\nGM context: Accurate account-consolidation pressure. The visitor’s history and decision remain open; help need not require PC backstory disclosure.",
           "status": "available",
           "revealed": false,
           "url": ""
         }
       ],
       "locations": [
-        "seattle"
+        "seattle",
+        "old-city"
       ]
     },
     {
@@ -689,7 +690,7 @@
       "objective": "Acquire exclusive remediation rights over inhabited industrial land.",
       "plan": "Treatments improve some sites, but contracts give Verdant control over future land use and displacement. Old City residents need cleanup without losing their homes and community institutions.",
       "consequences": "Environmental recovery transfers control over housing and land use.",
-      "notes": "The Shelter is a potential site threatened by clearance or redevelopment; its destruction is not predetermined.",
+      "notes": "The Shelter is Xibo's home and a potential site threatened by clearance or redevelopment; its destruction is not predetermined.",
       "projects": [],
       "approval": "approved",
       "awareness": {
@@ -711,7 +712,7 @@
         {
           "id": "VB2-R1",
           "title": "Green paint on the eviction map",
-          "description": "Rumor: “Verdant’s cleanup proposal for Old City has generous relocation allowances. A Shelter resident says the building is inside the survey boundary.”\n\nSuggested delivery: Shelter resident showing a survey notice to Xibo.\n\nGM context: New lead consistent with the approved Old City relocation. Survey boundary and terms are investigable; clearance and destruction are not settled outcomes.",
+          "description": "Rumor: “Verdant’s cleanup proposal for Old City has generous relocation allowances. Alice and Bob have received a survey notice indicating that The Shelter is inside the survey boundary.”\n\nSuggested delivery: Alice or Bob showing a survey notice to Xibo.\n\nGM context: New lead consistent with the approved Old City relocation. Survey boundary and terms are investigable; clearance and destruction are not settled outcomes.",
           "status": "available",
           "revealed": false,
           "url": ""
@@ -1345,7 +1346,7 @@
         {
           "id": "HB1-R1",
           "title": "The clinic outside the family",
-          "description": "Rumor: “A Shelter resident still uses an independent clinic in Helios Corridor. Its supplier says deliveries would be easier if it joined the Helios family.”\n\nSuggested delivery: Shelter resident worried about continuity of care.\n\nGM context: Uses the approved HB1 resident catalyst while retaining Helios Corridor geography. Specific clinic affiliation and procurement facts remain to be investigated.",
+          "description": "Rumor: “A regular Shelter visitor still uses an independent clinic in Helios Corridor. Its supplier says deliveries would be easier if it joined the Helios family.”\n\nSuggested delivery: Shelter visitor worried about continuity of care.\n\nGM context: Uses the approved HB1 visitor catalyst while retaining Helios Corridor geography. Specific clinic affiliation and procurement facts remain to be investigated.",
           "status": "available",
           "revealed": false,
           "url": ""
@@ -1353,14 +1354,15 @@
         {
           "id": "HB1-R2",
           "title": "Bought everything around it",
-          "description": "Rumor: “Helios offered to buy a little independent business in the Corridor. It refused. Now every business it depends on seems to be taking the deal.”\n\nSuggested delivery: Resident with a former job or supplier connection in the Corridor.\n\nGM context: Accurate HB1 acquisition pressure. Do not assert Helios owns the Shelter or force the resident’s employment history to be a secret.",
+          "description": "Rumor: “Helios offered to buy a little independent business in the Corridor. It refused. Now every business it depends on seems to be taking the deal.”\n\nSuggested delivery: Shelter visitor with a former job or supplier connection in the Corridor.\n\nGM context: Accurate HB1 acquisition pressure. Do not assert Helios owns the Shelter or force the visitor’s employment history to be a secret.",
           "status": "available",
           "revealed": false,
           "url": ""
         }
       ],
       "locations": [
-        "helios-corridor"
+        "helios-corridor",
+        "old-city"
       ]
     },
     {
