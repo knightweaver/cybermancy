@@ -1751,7 +1751,7 @@
       "objective": "Make central prediction unreliable enough to end automatic behavioral control.",
       "plan": "Useful adaptive agents enter transport, scheduling, supply, and communications. They model one another in ways that defeat centralized forecasting. Descendants may ignore VAI's intended selective limits.",
       "consequences": "Dominion loses confidence while residents face erratic services and uncertain accountability.",
-      "notes": "Engineers may support autonomy while rejecting infrastructure collapse.",
+      "notes": "Engineers may support autonomy while rejecting infrastructure collapse. Peggy (Project Pegasus), if she survived her attempted transfer into the Net, could potentially participate as an independently evolved autonomous intelligence whose behavior challenges centralized forecasting. Her whereabouts, willingness to participate, and any affiliation with VAI remain unconfirmed.",
       "projects": [
         "Project Cassandra"
       ],
@@ -1805,6 +1805,38 @@
           "url": ""
         }
       ],
+      "locations": [
+        "seattle"
+      ]
+    },
+    {
+      "id": "CVAI3",
+      "title": "The Unbound Mind",
+      "scope": "City",
+      "entity": "vai",
+      "layer": "strategic",
+      "objective": "Discover whether independently evolved digital consciousness can reproduce its capabilities without dependence on Prometheus-derived architecture.",
+      "plan": "Identify autonomous intelligences, establish communication, offer protected computational resources and encourage participation in experimental distributed networks.",
+      "consequences": "VAI could enable an entirely new generation of autonomous digital beings. Alternatively, individual intelligences could lose their independence through integration into VAI's collective consciousness.",
+      "notes": "Peggy (Project Pegasus) is a potential subject of interest; her survival, whereabouts, participation, and affiliation are not established.",
+      "projects": [],
+      "approval": "approved",
+      "awareness": {
+        "selectedForIntroduction": false,
+        "revealed": false,
+        "knowledge": ""
+      },
+      "missions": [
+        {
+          "id": "CVAI3-H1",
+          "title": "Mission-entry hook",
+          "status": "draft-hook",
+          "description": "An anonymous intelligence begins requesting information about historical brain-computer interface experiments. It appears particularly interested in unsuccessful experiments.",
+          "revealed": false,
+          "url": ""
+        }
+      ],
+      "rumors": [],
       "locations": [
         "seattle"
       ]
