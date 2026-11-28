@@ -4,9 +4,7 @@
 
 **Source:** Canonical GM Seattle Atlas GeoJSON, with GM-only notes excluded from prompts
 
-**Expected manifest rows:** 67
-
-**Expected enabled rows:** 67
+**Expected manifest rows:** One per canonical GM Atlas feature. All rows must be enabled.
 
 ## Purpose
 
@@ -16,10 +14,10 @@ This manifest is the deterministic production boundary between the Seattle Atlas
 
 | Source layer | Required rows | Preset family |
 |---|---:|---|
-| Regions | 5 | `regionEnvironment` |
-| Districts | 11 | `districtEnvironment` |
-| Point and event POIs | 45 | `locationEnvironment` or `eventEnvironment` |
-| Routes and corridors | 6 | `routeEnvironment` |
+| Regions | Derived from regions.geojson | `regionEnvironment` |
+| Districts | Derived from districts.geojson | `districtEnvironment` |
+| Point and event POIs | Derived from non-route context features | `locationEnvironment` or `eventEnvironment` |
+| Routes and corridors | Derived from route context features | `routeEnvironment` |
 
 ## Core fields
 
@@ -38,7 +36,7 @@ Additional columns follow the Edgeheart manifest conventions and are ignored saf
 
 ## Validation rules
 
-1. Exactly 67 manifest rows: 5 regions, 11 districts, 45 point/event POIs, and 6 routes. All current Atlas features have final art assets and must be `enabled=true`.
+1. Exactly one manifest row per canonical GM Atlas feature, with coverage derived from the source datasets. All current Atlas features have final art assets and must be `enabled=true`.
 2. Each GM atlas feature appears exactly once and matches the player atlas by ID and name.
 3. `record_id` and `output_filename` values are unique.
 4. Every row resolves to a declared preset family and approved substyle.
