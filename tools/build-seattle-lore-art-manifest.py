@@ -82,6 +82,7 @@ VISUAL_SPECS: dict[str, tuple[str, str]] = {
     "Port of Tacoma": ("industrial", "A vast working deepwater port with container cranes, ocean-going cargo ships, rail transfer, military logistics, harbor patrols, and credentialed freight zones. Show the port as the material foundation of Tacoma's independence and regional trade."),
     "Porter Way Memorial": ("memorial", "A restrained roadside memorial near Milton honoring school-bus bombing victims: a protected shelter, weathered personal offerings, flowers, small lights, families and travelers pausing beside the route. Do not reenact the attack, show bodies, or introduce current extremist activity."),
     "Tacoma Defensive Zone": ("industrial", "A porous fortified approach near Fife and Milton where through traffic continues along I-5 while side routes into Tacoma pass inspection. Include layered checkpoints, earthworks, watch positions, commercial vehicles, and visible restraint rather than a sealed border or firefight."),
+    "The Shelter": ("civic", "A huge weathered Gothic stone church amid northern Old City skyscrapers, adapted into a temporary shelter: cracked masonry, patched entrance canopies, warm amber windows, donated supplies, and people arriving or leaving on rain-wet streets. Emphasize dignity, practical care, and the contrast between the old church and surrounding towers."),
     "Alder House": ("civic", "A grounded view of a former hotel converted into a busy neighborhood shelter: repaired lobby windows, practical intake desk, donated supplies, residents and outreach workers moving through a dignified but heavily used building. Emphasize continuity, care, and Old City street life rather than misery."),
     "The Stadium": ("civic", "A large continuously modernized stadium complex at the edge of Old City, mixing old concrete structure with layered upgrades, transit crowds, event staff, food vendors, and changing corporate sponsorship surfaces without readable branding. It should feel like infrastructure that has survived by being endlessly renovated."),
     "The Long Table": ("street", "An old diner-bar interior just south of the Corporate Core: repaired booths, long counter, mechanics and service workers beside quiet corporate employees and people seeking anonymity, worn surfaces, practical food, restrained lighting, and a sense that nobody asks unnecessary questions."),
@@ -105,6 +106,7 @@ PENDING_ART_NAMES: set[str] = set()
 
 
 PARENT_BY_NAME = {
+    "The Shelter": "district-5-old-city",
     "Alder House": "district-5-old-city",
     "The Stadium": "district-5-old-city",
     "The Long Table": "district-5-old-city",
@@ -332,7 +334,7 @@ SCHEMA = """# Cybermancy Seattle Lore Art Manifest Schema v0.1
 
 **Source:** Canonical GM Seattle Atlas GeoJSON, with GM-only notes excluded from prompts
 
-**Expected manifest rows:** 67\n\n**Expected enabled rows:** 67
+**Expected manifest rows:** One per canonical GM Atlas feature. All rows must be enabled.
 
 ## Purpose
 
@@ -342,10 +344,10 @@ This manifest is the deterministic production boundary between the Seattle Atlas
 
 | Source layer | Required rows | Preset family |
 |---|---:|---|
-| Regions | 5 | `regionEnvironment` |
-| Districts | 11 | `districtEnvironment` |
-| Point and event POIs | 45 | `locationEnvironment` or `eventEnvironment` |
-| Routes and corridors | 6 | `routeEnvironment` |
+| Regions | Derived from regions.geojson | `regionEnvironment` |
+| Districts | Derived from districts.geojson | `districtEnvironment` |
+| Point and event POIs | Derived from non-route context features | `locationEnvironment` or `eventEnvironment` |
+| Routes and corridors | Derived from route context features | `routeEnvironment` |
 
 ## Core fields
 
@@ -364,7 +366,7 @@ Additional columns follow the Edgeheart manifest conventions and are ignored saf
 
 ## Validation rules
 
-1. Exactly 67 manifest rows: 5 regions, 11 districts, 45 point/event POIs, and 6 routes. All current Atlas features have final art assets and must be `enabled=true`.
+1. Exactly one manifest row per canonical GM Atlas feature, with coverage derived from the source datasets. All current Atlas features have final art assets and must be `enabled=true`.
 2. Each GM atlas feature appears exactly once and matches the player atlas by ID and name.
 3. `record_id` and `output_filename` values are unique.
 4. Every row resolves to a declared preset family and approved substyle.
@@ -412,18 +414,15 @@ The builder fails if atlas coverage, player/GM feature identity, parent links, p
 
 
 def validate(rows: list[dict[str, str]]) -> None:
-    counts = {
-        "region": sum(row["record_id"].startswith("region-") for row in rows),
-        "district": sum(row["record_id"].startswith("district-") for row in rows),
-        "route": sum(row["atlas_category"] == "route" for row in rows),
-    }
-    counts["poi"] = len(rows) - counts["region"] - counts["district"] - counts["route"]
-    if len(rows) != 67 or counts != {"region": 5, "district": 11, "route": 6, "poi": 45}:
-        raise ValueError(f"Unexpected coverage: rows={len(rows)} counts={counts}")
-    enabled_count = sum(row["enabled"].lower() == "true" for row in rows)
-    pending_count = sum(row["enabled"].lower() == "false" for row in rows)
-    if enabled_count != 67 or pending_count != 0:
-        raise ValueError(f"Unexpected art readiness: enabled={enabled_count} pending={pending_count}")
+    filenames = ("regions.geojson", "districts.geojson", "context.geojson")
+    expected = [(filename, str(feature["id"])) for filename in filenames for feature in load_features(filename)]
+    actual = [(row["source_dataset"], row["source_feature_id"]) for row in rows]
+    if len(expected) != len(set(expected)):
+        raise ValueError("Duplicate canonical atlas feature identity")
+    if len(actual) != len(set(actual)) or set(actual) != set(expected):
+        raise ValueError(f"Unexpected coverage: missing={set(expected) - set(actual)}, extra={set(actual) - set(expected)}")
+    if any(row["enabled"].lower() != "true" for row in rows):
+        raise ValueError("Unexpected art readiness: all current atlas features must be enabled")
     for key in ("record_id", "output_filename"):
         values = [row[key] for row in rows]
         if len(values) != len(set(values)):
